@@ -1,0 +1,1116 @@
+{
+ "sprites": [
+  {
+   "name": "goose_tank_idle",
+   "sheet": 1,
+   "x": 31,
+   "y": 56,
+   "w": 270,
+   "h": 214
+  },
+  {
+   "name": "goose_tank_move",
+   "sheet": 1,
+   "x": 323,
+   "y": 20,
+   "w": 333,
+   "h": 256
+  },
+  {
+   "name": "goose_tank_drill",
+   "sheet": 1,
+   "x": 686,
+   "y": 56,
+   "w": 353,
+   "h": 238
+  },
+  {
+   "name": "goose_tank_deployed",
+   "sheet": 1,
+   "x": 1031,
+   "y": 41,
+   "w": 294,
+   "h": 245
+  },
+  {
+   "name": "otter_sled_idle",
+   "sheet": 1,
+   "x": 62,
+   "y": 331,
+   "w": 221,
+   "h": 181
+  },
+  {
+   "name": "otter_sled_move",
+   "sheet": 1,
+   "x": 345,
+   "y": 340,
+   "w": 292,
+   "h": 172
+  },
+  {
+   "name": "otter_sled_turn",
+   "sheet": 1,
+   "x": 717,
+   "y": 334,
+   "w": 257,
+   "h": 178
+  },
+  {
+   "name": "otter_sled_fire",
+   "sheet": 1,
+   "x": 1048,
+   "y": 331,
+   "w": 261,
+   "h": 181
+  },
+  {
+   "name": "beetle_harvester_idle",
+   "sheet": 1,
+   "x": 27,
+   "y": 591,
+   "w": 172,
+   "h": 124
+  },
+  {
+   "name": "beetle_harvester_move",
+   "sheet": 1,
+   "x": 220,
+   "y": 591,
+   "w": 209,
+   "h": 124
+  },
+  {
+   "name": "beetle_harvester_mine",
+   "sheet": 1,
+   "x": 454,
+   "y": 591,
+   "w": 221,
+   "h": 136
+  },
+  {
+   "name": "beetle_harvester_full",
+   "sheet": 1,
+   "x": 695,
+   "y": 570,
+   "w": 186,
+   "h": 145
+  },
+  {
+   "name": "beetle_harvester_dump",
+   "sheet": 1,
+   "x": 917,
+   "y": 566,
+   "w": 183,
+   "h": 159
+  },
+  {
+   "name": "beetle_harvester_wreck",
+   "sheet": 1,
+   "x": 1126,
+   "y": 547,
+   "w": 195,
+   "h": 174
+  },
+  {
+   "name": "treant_idle",
+   "sheet": 2,
+   "x": 43,
+   "y": 20,
+   "w": 249,
+   "h": 291
+  },
+  {
+   "name": "treant_walk",
+   "sheet": 2,
+   "x": 347,
+   "y": 16,
+   "w": 291,
+   "h": 287
+  },
+  {
+   "name": "treant_laser",
+   "sheet": 2,
+   "x": 713,
+   "y": 20,
+   "w": 249,
+   "h": 291
+  },
+  {
+   "name": "treant_rooted_hive",
+   "sheet": 2,
+   "x": 1025,
+   "y": 21,
+   "w": 297,
+   "h": 296
+  },
+  {
+   "name": "worker_bee_idle",
+   "sheet": 2,
+   "x": 50,
+   "y": 329,
+   "w": 175,
+   "h": 178
+  },
+  {
+   "name": "worker_bee_jet",
+   "sheet": 2,
+   "x": 260,
+   "y": 343,
+   "w": 243,
+   "h": 162
+  },
+  {
+   "name": "worker_bee_mine",
+   "sheet": 2,
+   "x": 576,
+   "y": 330,
+   "w": 200,
+   "h": 194
+  },
+  {
+   "name": "worker_bee_zap",
+   "sheet": 2,
+   "x": 820,
+   "y": 323,
+   "w": 264,
+   "h": 200
+  },
+  {
+   "name": "worker_bee_dead",
+   "sheet": 2,
+   "x": 1108,
+   "y": 353,
+   "w": 194,
+   "h": 161
+  },
+  {
+   "name": "drone_bee_idle",
+   "sheet": 2,
+   "x": 173,
+   "y": 540,
+   "w": 180,
+   "h": 176
+  },
+  {
+   "name": "drone_bee_acid",
+   "sheet": 2,
+   "x": 426,
+   "y": 536,
+   "w": 228,
+   "h": 199
+  },
+  {
+   "name": "drone_bee_weld",
+   "sheet": 2,
+   "x": 697,
+   "y": 534,
+   "w": 242,
+   "h": 203
+  },
+  {
+   "name": "drone_bee_cell",
+   "sheet": 2,
+   "x": 1002,
+   "y": 562,
+   "w": 166,
+   "h": 166
+  },
+  {
+   "name": "factory_a_pad",
+   "sheet": 3,
+   "x": 22,
+   "y": 94,
+   "w": 249,
+   "h": 150
+  },
+  {
+   "name": "factory_a_frame",
+   "sheet": 3,
+   "x": 298,
+   "y": 25,
+   "w": 229,
+   "h": 217
+  },
+  {
+   "name": "factory_a_built",
+   "sheet": 3,
+   "x": 553,
+   "y": 28,
+   "w": 252,
+   "h": 220
+  },
+  {
+   "name": "factory_a_burning",
+   "sheet": 3,
+   "x": 811,
+   "y": 25,
+   "w": 251,
+   "h": 220
+  },
+  {
+   "name": "factory_a_ruin",
+   "sheet": 3,
+   "x": 1073,
+   "y": 64,
+   "w": 252,
+   "h": 180
+  },
+  {
+   "name": "factory_b_pad",
+   "sheet": 3,
+   "x": 22,
+   "y": 315,
+   "w": 249,
+   "h": 150
+  },
+  {
+   "name": "factory_b_frame",
+   "sheet": 3,
+   "x": 298,
+   "y": 255,
+   "w": 229,
+   "h": 211
+  },
+  {
+   "name": "factory_b_built",
+   "sheet": 3,
+   "x": 553,
+   "y": 253,
+   "w": 239,
+   "h": 219
+  },
+  {
+   "name": "factory_b_burning",
+   "sheet": 3,
+   "x": 809,
+   "y": 253,
+   "w": 252,
+   "h": 216
+  },
+  {
+   "name": "factory_b_ruin",
+   "sheet": 3,
+   "x": 1073,
+   "y": 295,
+   "w": 252,
+   "h": 174
+  },
+  {
+   "name": "grove_seed",
+   "sheet": 3,
+   "x": 26,
+   "y": 589,
+   "w": 240,
+   "h": 145
+  },
+  {
+   "name": "grove_sprout",
+   "sheet": 3,
+   "x": 289,
+   "y": 494,
+   "w": 240,
+   "h": 240
+  },
+  {
+   "name": "grove_hive",
+   "sheet": 3,
+   "x": 552,
+   "y": 489,
+   "w": 240,
+   "h": 245
+  },
+  {
+   "name": "grove_burning",
+   "sheet": 3,
+   "x": 815,
+   "y": 486,
+   "w": 241,
+   "h": 248
+  },
+  {
+   "name": "grove_stump",
+   "sheet": 3,
+   "x": 1075,
+   "y": 572,
+   "w": 248,
+   "h": 164
+  },
+  {
+   "name": "tile_ice_a",
+   "sheet": 4,
+   "x": 21,
+   "y": 34,
+   "w": 245,
+   "h": 161
+  },
+  {
+   "name": "tile_cobble_a",
+   "sheet": 4,
+   "x": 285,
+   "y": 35,
+   "w": 246,
+   "h": 159
+  },
+  {
+   "name": "tile_snowcliff_a",
+   "sheet": 4,
+   "x": 549,
+   "y": 27,
+   "w": 246,
+   "h": 168
+  },
+  {
+   "name": "tile_glowmoss2_a",
+   "sheet": 4,
+   "x": 813,
+   "y": 34,
+   "w": 246,
+   "h": 161
+  },
+  {
+   "name": "tile_dirt_a",
+   "sheet": 4,
+   "x": 1078,
+   "y": 35,
+   "w": 245,
+   "h": 160
+  },
+  {
+   "name": "tile_ice_b",
+   "sheet": 4,
+   "x": 21,
+   "y": 213,
+   "w": 245,
+   "h": 160
+  },
+  {
+   "name": "tile_cobble_b",
+   "sheet": 4,
+   "x": 285,
+   "y": 214,
+   "w": 246,
+   "h": 159
+  },
+  {
+   "name": "tile_snowcliff_b",
+   "sheet": 4,
+   "x": 550,
+   "y": 208,
+   "w": 245,
+   "h": 166
+  },
+  {
+   "name": "tile_glowmoss2_b",
+   "sheet": 4,
+   "x": 814,
+   "y": 210,
+   "w": 245,
+   "h": 164
+  },
+  {
+   "name": "tile_dirt_b",
+   "sheet": 4,
+   "x": 1078,
+   "y": 213,
+   "w": 245,
+   "h": 161
+  },
+  {
+   "name": "ore_full",
+   "sheet": 4,
+   "x": 40,
+   "y": 395,
+   "w": 176,
+   "h": 166
+  },
+  {
+   "name": "ore_half",
+   "sheet": 4,
+   "x": 257,
+   "y": 414,
+   "w": 174,
+   "h": 144
+  },
+  {
+   "name": "ore_low",
+   "sheet": 4,
+   "x": 473,
+   "y": 443,
+   "w": 177,
+   "h": 116
+  },
+  {
+   "name": "scrap_full",
+   "sheet": 4,
+   "x": 683,
+   "y": 406,
+   "w": 195,
+   "h": 153
+  },
+  {
+   "name": "scrap_half",
+   "sheet": 4,
+   "x": 903,
+   "y": 420,
+   "w": 193,
+   "h": 139
+  },
+  {
+   "name": "scrap_low",
+   "sheet": 4,
+   "x": 1125,
+   "y": 437,
+   "w": 180,
+   "h": 120
+  },
+  {
+   "name": "acid_vent_full",
+   "sheet": 4,
+   "x": 33,
+   "y": 579,
+   "w": 189,
+   "h": 153
+  },
+  {
+   "name": "acid_vent_half",
+   "sheet": 4,
+   "x": 251,
+   "y": 585,
+   "w": 188,
+   "h": 147
+  },
+  {
+   "name": "acid_crystal",
+   "sheet": 4,
+   "x": 468,
+   "y": 602,
+   "w": 188,
+   "h": 130
+  },
+  {
+   "name": "ice_rock_a",
+   "sheet": 4,
+   "x": 688,
+   "y": 585,
+   "w": 187,
+   "h": 146
+  },
+  {
+   "name": "glow_fungus",
+   "sheet": 4,
+   "x": 915,
+   "y": 589,
+   "w": 168,
+   "h": 139
+  },
+  {
+   "name": "ice_rock_b",
+   "sheet": 4,
+   "x": 1122,
+   "y": 585,
+   "w": 186,
+   "h": 147
+  },
+  {
+   "name": "fx_gatling_muzzle",
+   "sheet": 5,
+   "x": 39,
+   "y": 54,
+   "w": 262,
+   "h": 92
+  },
+  {
+   "name": "fx_fireball_arc",
+   "sheet": 5,
+   "x": 385,
+   "y": 53,
+   "w": 254,
+   "h": 96
+  },
+  {
+   "name": "fx_ice_cannon",
+   "sheet": 5,
+   "x": 712,
+   "y": 63,
+   "w": 263,
+   "h": 81
+  },
+  {
+   "name": "fx_drill_gun",
+   "sheet": 5,
+   "x": 1083,
+   "y": 55,
+   "w": 185,
+   "h": 102
+  },
+  {
+   "name": "fx_gatling_flash",
+   "sheet": 5,
+   "x": 28,
+   "y": 186,
+   "w": 72,
+   "h": 43
+  },
+  {
+   "name": "fx_bullet",
+   "sheet": 5,
+   "x": 100,
+   "y": 187,
+   "w": 117,
+   "h": 41
+  },
+  {
+   "name": "fx_bullet_impact",
+   "sheet": 5,
+   "x": 225,
+   "y": 163,
+   "w": 87,
+   "h": 86
+  },
+  {
+   "name": "fx_fireball",
+   "sheet": 5,
+   "x": 354,
+   "y": 158,
+   "w": 100,
+   "h": 96
+  },
+  {
+   "name": "fx_fire_splash",
+   "sheet": 5,
+   "x": 455,
+   "y": 175,
+   "w": 95,
+   "h": 74
+  },
+  {
+   "name": "fx_fire_puddle",
+   "sheet": 5,
+   "x": 561,
+   "y": 197,
+   "w": 87,
+   "h": 47
+  },
+  {
+   "name": "fx_ice_bolt",
+   "sheet": 5,
+   "x": 704,
+   "y": 188,
+   "w": 80,
+   "h": 40
+  },
+  {
+   "name": "fx_ice_spike",
+   "sheet": 5,
+   "x": 793,
+   "y": 174,
+   "w": 94,
+   "h": 67
+  },
+  {
+   "name": "fx_ice_ring",
+   "sheet": 5,
+   "x": 894,
+   "y": 166,
+   "w": 90,
+   "h": 84
+  },
+  {
+   "name": "fx_smoke_puff",
+   "sheet": 5,
+   "x": 1031,
+   "y": 164,
+   "w": 87,
+   "h": 86
+  },
+  {
+   "name": "fx_spark",
+   "sheet": 5,
+   "x": 1122,
+   "y": 167,
+   "w": 94,
+   "h": 84
+  },
+  {
+   "name": "fx_drill_debris",
+   "sheet": 5,
+   "x": 1224,
+   "y": 164,
+   "w": 91,
+   "h": 86
+  },
+  {
+   "name": "fx_tree_laser",
+   "sheet": 5,
+   "x": 43,
+   "y": 310,
+   "w": 256,
+   "h": 97
+  },
+  {
+   "name": "fx_chain_lightning",
+   "sheet": 5,
+   "x": 377,
+   "y": 327,
+   "w": 264,
+   "h": 68
+  },
+  {
+   "name": "fx_acid_pod_arc",
+   "sheet": 5,
+   "x": 746,
+   "y": 320,
+   "w": 190,
+   "h": 84
+  },
+  {
+   "name": "fx_acid_hose",
+   "sheet": 5,
+   "x": 1065,
+   "y": 322,
+   "w": 223,
+   "h": 86
+  },
+  {
+   "name": "fx_laser_segment",
+   "sheet": 5,
+   "x": 25,
+   "y": 424,
+   "w": 93,
+   "h": 89
+  },
+  {
+   "name": "fx_acid_splash",
+   "sheet": 5,
+   "x": 121,
+   "y": 432,
+   "w": 94,
+   "h": 78
+  },
+  {
+   "name": "fx_acid_puddle",
+   "sheet": 5,
+   "x": 223,
+   "y": 431,
+   "w": 92,
+   "h": 78
+  },
+  {
+   "name": "fx_lightning_a",
+   "sheet": 5,
+   "x": 359,
+   "y": 422,
+   "w": 94,
+   "h": 94
+  },
+  {
+   "name": "fx_lightning_ring",
+   "sheet": 5,
+   "x": 453,
+   "y": 421,
+   "w": 92,
+   "h": 95
+  },
+  {
+   "name": "fx_lightning_burst",
+   "sheet": 5,
+   "x": 555,
+   "y": 421,
+   "w": 98,
+   "h": 94
+  },
+  {
+   "name": "fx_acid_pod",
+   "sheet": 5,
+   "x": 699,
+   "y": 432,
+   "w": 74,
+   "h": 80
+  },
+  {
+   "name": "fx_acid_pod_burst",
+   "sheet": 5,
+   "x": 783,
+   "y": 422,
+   "w": 95,
+   "h": 91
+  },
+  {
+   "name": "fx_acid_cloud",
+   "sheet": 5,
+   "x": 887,
+   "y": 419,
+   "w": 95,
+   "h": 95
+  },
+  {
+   "name": "fx_hose_spray",
+   "sheet": 5,
+   "x": 1034,
+   "y": 436,
+   "w": 180,
+   "h": 76
+  },
+  {
+   "name": "fx_acid_star",
+   "sheet": 5,
+   "x": 1196,
+   "y": 421,
+   "w": 123,
+   "h": 97
+  },
+  {
+   "name": "fx_explode_1",
+   "sheet": 5,
+   "x": 21,
+   "y": 595,
+   "w": 101,
+   "h": 104
+  },
+  {
+   "name": "fx_explode_2",
+   "sheet": 5,
+   "x": 123,
+   "y": 598,
+   "w": 99,
+   "h": 101
+  },
+  {
+   "name": "fx_explode_3",
+   "sheet": 5,
+   "x": 225,
+   "y": 590,
+   "w": 109,
+   "h": 110
+  },
+  {
+   "name": "fx_explode_4",
+   "sheet": 5,
+   "x": 341,
+   "y": 590,
+   "w": 92,
+   "h": 111
+  },
+  {
+   "name": "fx_explode_5",
+   "sheet": 5,
+   "x": 445,
+   "y": 590,
+   "w": 89,
+   "h": 111
+  },
+  {
+   "name": "fx_acidburst_1",
+   "sheet": 5,
+   "x": 573,
+   "y": 593,
+   "w": 106,
+   "h": 107
+  },
+  {
+   "name": "fx_acidburst_2",
+   "sheet": 5,
+   "x": 681,
+   "y": 590,
+   "w": 108,
+   "h": 113
+  },
+  {
+   "name": "fx_acidburst_3",
+   "sheet": 5,
+   "x": 789,
+   "y": 596,
+   "w": 103,
+   "h": 101
+  },
+  {
+   "name": "fx_acidburst_4",
+   "sheet": 5,
+   "x": 897,
+   "y": 588,
+   "w": 98,
+   "h": 111
+  },
+  {
+   "name": "fx_scorch_1",
+   "sheet": 5,
+   "x": 1028,
+   "y": 643,
+   "w": 91,
+   "h": 45
+  },
+  {
+   "name": "fx_scorch_2",
+   "sheet": 5,
+   "x": 1122,
+   "y": 605,
+   "w": 91,
+   "h": 84
+  },
+  {
+   "name": "fx_scorch_3",
+   "sheet": 5,
+   "x": 1213,
+   "y": 588,
+   "w": 112,
+   "h": 106
+  },
+  {
+   "name": "tower_gatling",
+   "sheet": 6,
+   "x": 34,
+   "y": 66,
+   "w": 232,
+   "h": 303
+  },
+  {
+   "name": "tower_railgun",
+   "sheet": 6,
+   "x": 310,
+   "y": 25,
+   "w": 217,
+   "h": 344
+  },
+  {
+   "name": "tower_mortar",
+   "sheet": 6,
+   "x": 551,
+   "y": 68,
+   "w": 242,
+   "h": 302
+  },
+  {
+   "name": "tower_radar",
+   "sheet": 6,
+   "x": 856,
+   "y": 28,
+   "w": 211,
+   "h": 348
+  },
+  {
+   "name": "tower_tesla",
+   "sheet": 6,
+   "x": 1121,
+   "y": 46,
+   "w": 167,
+   "h": 323
+  },
+  {
+   "name": "tower_tree_crystal",
+   "sheet": 6,
+   "x": 43,
+   "y": 415,
+   "w": 204,
+   "h": 318
+  },
+  {
+   "name": "tower_tree_lightning",
+   "sheet": 6,
+   "x": 306,
+   "y": 402,
+   "w": 196,
+   "h": 335
+  },
+  {
+   "name": "tower_tree_acid",
+   "sheet": 6,
+   "x": 544,
+   "y": 491,
+   "w": 255,
+   "h": 245
+  },
+  {
+   "name": "tower_tree_solar",
+   "sheet": 6,
+   "x": 807,
+   "y": 410,
+   "w": 270,
+   "h": 325
+  },
+  {
+   "name": "tower_tree_hive",
+   "sheet": 6,
+   "x": 1102,
+   "y": 414,
+   "w": 207,
+   "h": 322
+  },
+  {
+   "name": "tile_jungle_a",
+   "sheet": 7,
+   "x": 21,
+   "y": 31,
+   "w": 245,
+   "h": 164
+  },
+  {
+   "name": "tile_rootmud_a",
+   "sheet": 7,
+   "x": 285,
+   "y": 35,
+   "w": 245,
+   "h": 159
+  },
+  {
+   "name": "tile_river_a",
+   "sheet": 7,
+   "x": 550,
+   "y": 37,
+   "w": 244,
+   "h": 157
+  },
+  {
+   "name": "tile_cliff_a",
+   "sheet": 7,
+   "x": 814,
+   "y": 19,
+   "w": 245,
+   "h": 175
+  },
+  {
+   "name": "tile_glowmoss_a",
+   "sheet": 7,
+   "x": 1078,
+   "y": 34,
+   "w": 245,
+   "h": 161
+  },
+  {
+   "name": "tile_jungle_b",
+   "sheet": 7,
+   "x": 21,
+   "y": 210,
+   "w": 245,
+   "h": 163
+  },
+  {
+   "name": "tile_rootmud_b",
+   "sheet": 7,
+   "x": 285,
+   "y": 214,
+   "w": 245,
+   "h": 159
+  },
+  {
+   "name": "tile_river_b",
+   "sheet": 7,
+   "x": 549,
+   "y": 215,
+   "w": 245,
+   "h": 159
+  },
+  {
+   "name": "tile_cliff_b",
+   "sheet": 7,
+   "x": 814,
+   "y": 203,
+   "w": 245,
+   "h": 171
+  },
+  {
+   "name": "tile_glowmoss_b",
+   "sheet": 7,
+   "x": 1078,
+   "y": 212,
+   "w": 245,
+   "h": 162
+  },
+  {
+   "name": "prop_tree_canopy",
+   "sheet": 7,
+   "x": 26,
+   "y": 389,
+   "w": 201,
+   "h": 190
+  },
+  {
+   "name": "prop_tree_vine",
+   "sheet": 7,
+   "x": 259,
+   "y": 402,
+   "w": 172,
+   "h": 174
+  },
+  {
+   "name": "prop_tree_small",
+   "sheet": 7,
+   "x": 486,
+   "y": 406,
+   "w": 150,
+   "h": 170
+  },
+  {
+   "name": "prop_palms",
+   "sheet": 7,
+   "x": 693,
+   "y": 408,
+   "w": 178,
+   "h": 166
+  },
+  {
+   "name": "prop_fern",
+   "sheet": 7,
+   "x": 910,
+   "y": 422,
+   "w": 179,
+   "h": 149
+  },
+  {
+   "name": "prop_monstera",
+   "sheet": 7,
+   "x": 1122,
+   "y": 423,
+   "w": 184,
+   "h": 151
+  },
+  {
+   "name": "prop_mushrooms_glow",
+   "sheet": 7,
+   "x": 57,
+   "y": 593,
+   "w": 137,
+   "h": 139
+  },
+  {
+   "name": "prop_pitcher_plant",
+   "sheet": 7,
+   "x": 278,
+   "y": 594,
+   "w": 136,
+   "h": 138
+  },
+  {
+   "name": "prop_glow_flower",
+   "sheet": 7,
+   "x": 493,
+   "y": 589,
+   "w": 139,
+   "h": 143
+  },
+  {
+   "name": "prop_ruins",
+   "sheet": 7,
+   "x": 691,
+   "y": 596,
+   "w": 178,
+   "h": 138
+  },
+  {
+   "name": "prop_log",
+   "sheet": 7,
+   "x": 908,
+   "y": 601,
+   "w": 181,
+   "h": 126
+  },
+  {
+   "name": "prop_roots",
+   "sheet": 7,
+   "x": 1126,
+   "y": 616,
+   "w": 185,
+   "h": 109
+  }
+ ]
+}

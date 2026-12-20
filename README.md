@@ -3,6 +3,32 @@
 A hard fork of REDGARDEN, full history preserved, diverging forward from here as its own project
 — same real precedent `shankpit-460` already established for `SHANKPIT`.
 
+## ECOWAR RTS — Industry vs Forest (web, 2026-12-20)
+
+A real-time strategy game in an isometric view, playable in a browser on tablet, phone or desktop. **Industry** (beetle harvesters,
+otter sleds, goose tanks, gatling/mortar/tesla/railgun towers) fights **the Forest** (worker bees, acid drones, treants, crystal/
+lightning/acid/solar/hive trees). Both sides mine their own resource (ore and scrap / acid crystals and glow fungus), train units at
+their HQ, and build towers. The Forest is played by an AI. You win by burning the Grove; you lose when the Factory falls.
+
+- **Rules are PARENA.** Every number and decision rule (hp, speed, range, damage and the counters between unit types, costs, build
+  times, harvest timings, which unit trains where, tower placement, which art stage a building or field shows, the Forest AI's
+  build order and when it attacks, who has won) lives in `PARENA/stdlib/ecowar/rts_rules.prn`. That file is compiled to
+  `web/rules.wasm` (3.7 KB) by `scripts/build_rules_wasm.sh`, which also runs `web/rules_test.mjs`.
+- **The client is JS + canvas** (`web/index.html`, `web/ecowar.mjs`): map, pathing, movement, projectiles, rendering and input.
+  It asks the wasm for every rule.
+- **The art** is the founder's 7 sprite sheets (`assets/ecowar_art/sheets/`), cut into 139 named sprites by
+  `scripts/cut_art_sheets.py` (`assets/ecowar_art/sprites/` + `atlas.json`) and turned into web sprites by `scripts/build_web_sprites.py`.
+
+Run it: `cd web && python3 -m http.server 8765`, open http://localhost:8765. Rebuild the rules after changing the `.prn`:
+`PARENA_ROOT=../PARENA bash scripts/build_rules_wasm.sh`.
+
+Controls: tap a unit then tap the ground to move it or an enemy to attack; drag to pan; shift-drag (desktop) to box-select; pinch or
+wheel to zoom; *Army* selects all fighters, *Base* jumps home. Tap a tower button, then a tile, to build.
+
+Honest status: tested headless (Playwright) on desktop and phone viewports, no page errors. Without input the Forest wins at about
+3:20. A scripted defend-then-push player wins at 7:31. Not yet hand-played on a real tablet. Single player vs AI only. No
+multiplayer, no fog of war, no sound, one map (seeded). It is separate from the C/SDL2 arena below, which is unchanged.
+
 ## What this is (current, 2026-08-27 — supersedes the 2026-08-20 scoping below)
 
 Founder real-time, this session: "ok start working on ecowar in the redgarden repo" → "we need

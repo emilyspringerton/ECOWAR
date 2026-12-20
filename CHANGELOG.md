@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-20
+- New: ECOWAR RTS, Industry vs Forest, in `web/`. Isometric, browser-playable on tablet/phone/desktop, single player vs a Forest
+  AI. All rules in PARENA (`PARENA/stdlib/ecowar/rts_rules.prn` -> `web/rules.wasm`, tested by `web/rules_test.mjs`). The founder's
+  7 sprite sheets are cut into 139 named sprites (`scripts/cut_art_sheets.py`, `assets/ecowar_art/`). README has a new section on it.
+
 ## 2026-10-08
 - First BIG_O faction bridge (EMPIRE NORTHSTAR §3.1, kanban #576): card resolution now reads the
   caster's BIG_O decorum band and gates CANCELLED casters out, and writes the cast back to decorum.

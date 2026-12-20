@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>ECOWAR</title>
+<style>
+  :root { --ink: #eef3e6; --dim: #9fb09a; --panel: rgba(14, 20, 16, .86); --edge: rgba(150, 200, 140, .22); --gold: #ffd76a; --leaf: #7dff9a; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1410; color: var(--ink); font: 14px/1.3 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; touch-action: none; user-select: none; }
+  #cv { position: fixed; inset: 0; display: block; }
+  .hud { position: fixed; left: 0; right: 0; display: flex; gap: 8px; align-items: center; padding: 8px max(12px, env(safe-area-inset-left)); pointer-events: none; }
+  .hud > * { pointer-events: auto; }
+  #top { top: 0; justify-content: space-between; }
+  .chip { background: var(--panel); border: 1px solid var(--edge); border-radius: 10px; padding: 6px 10px; display: flex; gap: 10px; align-items: center; backdrop-filter: blur(6px); }
+  .chip b { color: var(--gold); font-variant-numeric: tabular-nums; }
+  .chip .e b { color: #ff9c8a; }
+  .brand { font-weight: 800; letter-spacing: .12em; }
+  .brand span { color: var(--leaf); }
+  .tools { display: flex; gap: 6px; }
+  .tools button, .act { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--edge); border-radius: 10px; cursor: pointer; }
+  .tools button { min-width: 40px; height: 36px; padding: 0 10px; }
+  .tools button:active, .act:active { transform: translateY(1px); }
+  #bottom { bottom: 0; flex-direction: column; align-items: stretch; padding-bottom: max(10px, env(safe-area-inset-bottom)); }
+  #info { align-self: center; background: var(--panel); border: 1px solid var(--edge); border-radius: 10px; padding: 5px 12px; color: var(--dim); max-width: 92vw; text-align: center; }
+  #bar { display: flex; gap: 6px; overflow-x: auto; padding: 4px 2px; scrollbar-width: none; justify-content: safe center; }
+  #bar::-webkit-scrollbar { display: none; }
+  .act { position: relative; flex: 0 0 auto; width: 78px; height: 88px; padding: 4px 4px 3px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+  .act img { width: 52px; height: 48px; object-fit: contain; }
+  .act .nm { font-size: 10.5px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .act .cost { font-size: 12px; color: var(--gold); font-weight: 700; }
+  .act .q { position: absolute; top: 3px; right: 5px; font-size: 12px; color: var(--leaf); font-weight: 700; }
+  .act.poor { opacity: .45; }
+  .act.on { border-color: var(--leaf); box-shadow: 0 0 0 2px rgba(125, 255, 154, .35) inset; }
+  .sep { width: 1px; background: var(--edge); margin: 6px 4px; flex: 0 0 auto; }
+  #toast { position: fixed; top: 64px; left: 50%; transform: translate(-50%, -8px); background: var(--panel); border: 1px solid var(--edge); padding: 8px 14px; border-radius: 10px; opacity: 0; transition: .2s; pointer-events: none; }
+  #toast.show { opacity: 1; transform: translate(-50%, 0); }
+  #load, #over { position: fixed; inset: 0; display: grid; place-items: center; background: radial-gradient(circle at 50% 40%, #1d2a1f, #080c09); text-align: center; }
+  #load[hidden], #over[hidden] { display: none; }
+  #load .t, #over h2 { font-size: 34px; font-weight: 900; letter-spacing: .18em; margin: 0 0 6px; }
+  #load .t span { color: var(--leaf); }
+  #load .s, #over p { color: var(--dim); margin: 0 0 18px; }
+  #load .b { width: 220px; height: 6px; border-radius: 4px; background: #233025; overflow: hidden; margin: 0 auto; }
+  #load .b i { display: block; height: 100%; width: 0; background: var(--leaf); transition: width .15s; }
+  #over { background: rgba(5, 8, 6, .78); }
+  #over button { font: inherit; font-weight: 700; padding: 10px 22px; border-radius: 10px; border: 1px solid var(--leaf); background: #18301f; color: var(--ink); cursor: pointer; }
+  @media (max-width: 560px) { .act { width: 66px; height: 80px; } .act img { width: 44px; height: 40px; } .brand { display: none; } }
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="top" class="hud">
+  <div class="chip"><span class="brand">ECO<span>WAR</span></span><span>Credits <b id="cr">0</b></span><span class="e">Grove <b id="ehp">0</b></span><span id="clock">0:00</span></div>
+  <div class="tools"><button id="army" title="Select all fighters">Army</button><button id="home" title="Back to base">Base</button><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button></div>
+</div>
+
+<div id="bottom" class="hud">
+  <div id="info"></div>
+  <div id="bar"></div>
+</div>
+
+<div id="toast"></div>
+
+<div id="load"><div><div class="t">ECO<span>WAR</span></div><div class="s">Industry against the Forest</div><div class="b"><i></i></div></div></div>
+<div id="over" hidden><div><h2></h2><p></p><button id="again">Play again</button></div></div>
+
+<script type="module">
+  import { main } from "./ecowar.mjs";
+  main().catch((e) => { document.querySelector("#load .s").textContent = "Couldn't start: " + e.message; console.error(e); });
+</script>
+</body>
+</html>
